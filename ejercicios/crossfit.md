@@ -2,3 +2,8 @@
 
 ## Descripción
 El CrossFit es un programa de entrenamiento de alta intensidad que combina ejercicios de weightlifting, gimnasia y cardio.
+
+## Beneficios
+- Mejora la condición física general.
+- Aumenta la fuerza y la resistencia simultáneamente.
+- Fomenta la comunidad y la motivación grupal.
