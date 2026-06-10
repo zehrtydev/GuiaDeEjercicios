@@ -12,3 +12,7 @@ Los ejercicios de flexibilidad mejoran el rango de movimiento de las articulacio
 1. Calienta antes de estirar.
 2. Mantén cada estiramiento entre 20-30 segundos.
 3. No rebotes, realiza movimientos suaves y controlados.
+
+## Consejos
+- Respira profundo durante cada estiramiento.
+- Estira ambos lados del cuerpo por igual.
