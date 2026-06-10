@@ -7,3 +7,8 @@ El yoga combina posturas físicas, técnicas de respiración y meditación para 
 - Reduce el estrés y la ansiedad.
 - Mejora la flexibilidad y el equilibrio.
 - Fomenta la concentración mental.
+
+## Instrucciones
+1. Busca un espacio tranquilo y usa una esterilla.
+2. Comienza con posturas básicas como la del niño o el perro boca abajo.
+3. Coordina cada movimiento con tu respiración.
